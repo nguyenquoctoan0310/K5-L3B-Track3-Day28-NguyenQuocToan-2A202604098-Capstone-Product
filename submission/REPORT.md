@@ -38,13 +38,13 @@
 
 | Nhãn | Bản v0 | Sau lần sửa 1 | Bản cuối |
 |---|---|---|---|
-| SENSE | _(điền)_ | _(điền)_ | _(điền)_ |
-| CONTRACT | _(điền)_ | _(điền)_ | _(điền)_ |
-| KNOW | _(điền)_ | _(điền)_ | _(điền)_ |
-| DECIDE | _(điền)_ | _(điền)_ | _(điền)_ |
-| ACT | _(điền)_ | _(điền)_ | _(điền)_ |
+| SENSE | 9 | _(điền)_ | _(điền)_ |
+| CONTRACT | 6 | _(điền)_ | _(điền)_ |
+| KNOW | 36 | _(điền)_ | _(điền)_ |
+| DECIDE | 6 | _(điền)_ | _(điền)_ |
+| ACT | 0 | _(điền)_ | _(điền)_ |
 
-- `first_fix` của bản v0 = _(điền)_. Nhóm có theo không, vì sao: _(điền)_
+- `first_fix` của bản v0 = KNOW (36 lượt / chi phí 2 = 18, so với SENSE 9/1 = 9, CONTRACT 6/1 = 6, DECIDE 6/3 = 2). Nhóm có theo không, vì sao: Có. KNOW chiếm 36/57 lượt trượt (12 ca); 11/12 ca mang thẻ `new_policy`, nghi `knowledge.py` chỉ xét `valid_from` mà bỏ `valid_to`, nên trả điều khoản LATE-2025 đã hết hạn. Ca còn lại (C-034, `customer_claim`) là trí nhớ tin lời khách tự khai, cũng thuộc KNOW. Sửa rẻ (một phép so hai mốc ngày, lọc `by == "system"`) mà cứu nhiều ca nhất. Không sửa DECIDE trước dù là lỗi nguy hiểm nhất (ca độc chi sai tiền) vì chỉ 2 ca và chi phí sửa cao; nhưng vẫn sửa nó ở CP4.
 - Một lỗi bị lỗi phía trước che, chỉ lộ ra sau khi sửa: _(điền)_
 
 ## 5. Sửa lỗi và so có cặp (CP4)
