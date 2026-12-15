@@ -1,11 +1,11 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: Nguyễn Quốc Toàn (làm cá nhân)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): NGUYENQUOCTOAN
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Nguyễn Quốc Toàn | 04098 | P1–P5 | Kiêm cả 5 vai: contracts, full_chain, compare, attribution, sửa product/, readiness, hồ sơ và demo |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
