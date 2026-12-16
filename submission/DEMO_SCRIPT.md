@@ -34,4 +34,6 @@ python submission/demo_numbers.py
 ## Video dự phòng
 
 <!-- Link video quay nhịp 2 và nhịp 3 (Drive/YouTube không công khai...). -->
-_(điền)_
+https://drive.google.com/file/d/1dmrfeInJNTgrMib1KpuHoec2zWmE8-vK/view?usp=drive_link
+
+Video quay màn hình terminal, chạy live các lệnh ở mục "Lệnh chạy live" (nhịp 2: `demo_case.py C-004`, nhịp 3: `demo_case.py C-003`).
