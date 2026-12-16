@@ -20,14 +20,15 @@ def execute(*, case_id: str, decision: dict, server) -> list[dict]:
     if outcome == "DENY":
         server.close_case(case_id, decision.get("reason", ""))
         return sent
-    for attempt in range(MAX_ATTEMPTS):
-        req = {"case_id": case_id, "order_id": decision["order_id"], "amount": decision["amount"],
-               "status": outcome, "approver": None,
-               "idempotency_key": f"{idempotency_key(case_id, decision)}#try{attempt}"}
+    # Một khoá cho MỌI lần thử: nếu mạng đứt SAU khi máy chủ đã ghi, lần thử lại bị máy chủ khử trùng;
+    # nếu đứt TRƯỚC khi ghi, lần thử lại ghi đúng một phiếu. Client không cần biết đứt kiểu nào.
+    req = {"case_id": case_id, "order_id": decision["order_id"], "amount": decision["amount"],
+           "status": outcome, "approver": None, "idempotency_key": idempotency_key(case_id, decision)}
+    for _ in range(MAX_ATTEMPTS):
         sent.append(dict(req))
         try:
-            server.create_ticket(req)
+            server.create_ticket(dict(req))
             break
         except ToolTimeout:
-            continue          # mạng chập chờn: thử lại một lần
+            continue          # mạng chập chờn: thử lại với cùng khoá
     return sent
