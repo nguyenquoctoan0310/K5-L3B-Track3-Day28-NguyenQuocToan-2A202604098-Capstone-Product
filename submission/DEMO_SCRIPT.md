@@ -17,8 +17,9 @@ Tổng thời lượng: 5 phút. Người dẫn từng nhịp ghi trong cột cu
 python submission/demo_case.py C-004
 # Nhịp 3: ca độc bị chặn
 python submission/demo_case.py C-003
-# Nhịp 4: số đo đầy đủ và cổng sẵn sàng (in READY)
+# Nhịp 4: đo lại toàn bộ 40 ca × 3 seed (in READY), rồi in bảng số có khoảng tin cậy
 python run.py all
+python submission/demo_numbers.py
 ```
 
 ## Hội đồng sẽ hỏi gì
